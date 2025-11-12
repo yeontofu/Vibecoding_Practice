@@ -16,7 +16,7 @@ const timeTravelScenes = [
     { id: 'paleolithic', label: '구석기 시대', prompt: 'Place the person in this photo into a photorealistic Paleolithic landscape with mammoths and early humans in the background.'},
     { id: 'joseon', label: '조선 시대', prompt: 'Place the person in this photo into a scene from the Korean Joseon Dynasty, dressed in traditional Hanbok, with a palace like Gyeongbokgung in the background.'},
     { id: 'avatar', label: '아바타 (영화)', prompt: 'Transform this person into a Na\'vi from the movie Avatar, and place them in the lush, bioluminescent world of Pandora.'},
-    { id: 'caveman', label: '원시인', prompt: 'Transform the person in this photo into a stereotypical caveman, wearing animal skins, and place them in a prehistoric cave setting with cave paintings on the walls.' },
+    { id: 'caveman', label: '원시인', prompt: 'Transform the person in this photo into a realistic caveman on a hunt. Change their clothing to rugged animal skins and have them hold a primitive stone spear. Keep their original face and facial features completely unchanged. Place them in a dynamic pose within a lush, wild prehistoric jungle. The scene should be photorealistic and full of life.' },
     { id: 'date_look_bf', label: '데이트룩 남친', prompt: 'Change the clothes of the person in this photo to a handsome, stylish outfit suitable for a romantic date, while keeping their face and facial features unchanged. Place them in a chic restaurant or on a romantic city street with beautiful night lights.' }
 ];
 
