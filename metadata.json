@@ -1,0 +1,7 @@
+{
+  "name": "Copy of 바이브코딩실습_연제원(시간여행_포토부스)",
+  "description": "An application to edit and analyze images using text prompts, and a 'time-travel' photo booth to place your face in historical scenes, all powered by Gemini.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
